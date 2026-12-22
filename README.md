@@ -1,6 +1,5 @@
 **Spindle terms of service**
 
-
 **Last updated: December 21, 2026**
 
 By installing or using Spindle, you agree to these terms. If you don’t agree, please don’t use the app.
